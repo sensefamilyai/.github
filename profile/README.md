@@ -1,0 +1,16 @@
+# Sense Family AI
+
+[Sense](https://getsense.ai) is the AI family organizer. Forward a school email, a flyer or a party invite, and Sense turns it into events, reminders, list items and chores the whole family sees, on phones, the web and a wall tablet.
+
+**Build on it.** Sense has an official MCP server and API, so your family plan works with the tools you already use:
+
+- **Claude, ChatGPT, Cursor, VS Code:** connect with OAuth, no password in a config file
+- **Home Assistant, NFC tags, receipt printers, scripts:** API tokens and a free change check for wall displays
+- **Skylight and other wall screens:** subscribe to the Sense calendar feed and anything your agent adds shows up on the screen
+
+| | |
+|---|---|
+| MCP server | [`sensefamilyai/sense-mcp`](https://github.com/sensefamilyai/sense-mcp) |
+| Setup guide | [getsense.ai/developer/mcp-setup](https://getsense.ai/developer/mcp-setup) |
+| Build ideas | [getsense.ai/developer](https://getsense.ai/developer/) |
+| Get the app | [getsense.ai/download](https://getsense.ai/download) |
