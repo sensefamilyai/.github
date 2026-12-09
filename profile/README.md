@@ -1,3 +1,5 @@
+<a href="https://getsense.ai"><img src="https://raw.githubusercontent.com/sensefamilyai/sense-mcp/main/assets/banner.png" alt="Sense: your family plan in every AI tool" width="100%"></a>
+
 # Sense Family AI
 
 [Sense](https://getsense.ai) is the AI family organizer. Forward a school email, a flyer or a party invite, and Sense turns it into events, reminders, list items and chores the whole family sees, on phones, the web and a wall tablet.
